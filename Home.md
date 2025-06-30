@@ -1,6 +1,7 @@
 Welcome to the Purity.Monitor wiki!  
 Relevant Papers:  
 [CSU](https://www.proquest.com/docview/2820225394?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses)  
+[Fermilab](https://lss.fnal.gov/archive/2014/pub/fermilab-pub-14-059-e.pdf)  
 Hardware Documentation:  
 [Turbo Pump](https://www.idealvac.com/files/manualsII/Edwards_EXT255H_Manual.pdf?srsltid=AfmBOoq5hEA6MF_3O2RKowE282Rhm_bVEkH4uVz3l7hzYSeTaKUUuNLJ)  
 [Roughing Pump]  
