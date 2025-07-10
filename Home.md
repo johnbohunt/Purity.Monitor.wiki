@@ -4,9 +4,10 @@ Relevant Papers:
 [Fermilab Purity Monitor](https://lss.fnal.gov/archive/2014/pub/fermilab-pub-14-059-e.pdf)  
 [Triplet State Lifetime in Gaseous Argon](https://link.springer.com/article/10.1140/epja/i2019-12867-2)  
 [ELECTRON MOBILITY IN DENSE ARGON GAS AT SEVERAL TEMPERATURES](https://arxiv.org/pdf/physics/0210104) - pp. 8  
+[Newport - Optics](https://www.newport.com/t/light-collection-and-systems-throughput)  
 Hardware Documentation:  
 [Turbo Pump](https://www.idealvac.com/files/manualsII/Edwards_EXT255H_Manual.pdf?srsltid=AfmBOoq5hEA6MF_3O2RKowE282Rhm_bVEkH4uVz3l7hzYSeTaKUUuNLJ)  
 [Roughing Pump](https://us.my.edwardsvacuum.com/en/USD/Catalog/Pumps/Dry-Scroll-Pumps/nXDSi-Scroll-Pumps/nXDS15i/p/A73702983) - [PDF](https://github.com/johnbohunt/Purity.Monitor/blob/main/Hardware.Documentation/A73501880-Instructions.pdf)    
 [2W Flashlamp](https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/etd/Xe-F_TLS1022E.pdf) - L13651-12, pp. 7 for specs    
 [Cryolite](https://www.alkegen.com/wp-content/uploads/2023/09/CRYO-LITE%C2%AE_Form-A-5234_Rev-1_Web.pdf)  
-[Janes' Comment on Optics](https://github.com/johnbohunt/Purity.Monitor/wiki/James'-Comment-on-Optics)  
+[James' Comment on Optics](https://github.com/johnbohunt/Purity.Monitor/wiki/James'-Comment-on-Optics)  
