@@ -11,5 +11,6 @@ Hardware Documentation:
 [2W Flashlamp](https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/etd/Xe-F_TLS1022E.pdf) - L13651-12, pp. 7 for specs    
 [Cremat CR-110-R2.2](https://www.cremat.com/CR-110-R2.2.pdf)  
 [Cremat CR-150-R6 CSP Evaluation Board](https://www.cremat.com/cr-150-r6/)  
+[Cremat Testing a CSP](https://www.cremat.com/testing-a-csp/#:~:text=When%20testing%20a%20CR%2D110,CR%2D150%2DR6%20board.)  
 [Cryolite](https://www.alkegen.com/wp-content/uploads/2023/09/CRYO-LITE%C2%AE_Form-A-5234_Rev-1_Web.pdf)  
 [James' Comment on Optics](https://github.com/johnbohunt/Purity.Monitor/wiki/James'-Comment-on-Optics)  
