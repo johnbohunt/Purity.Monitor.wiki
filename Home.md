@@ -6,7 +6,7 @@ Relevant Papers:
 [ELECTRON MOBILITY IN DENSE ARGON GAS AT SEVERAL TEMPERATURES](https://arxiv.org/pdf/physics/0210104) - pp. 8  
 [Newport - Optics](https://www.newport.com/t/light-collection-and-systems-throughput)  
 Hardware Documentation:  
-[Turbo Pump](https://www.idealvac.com/files/manualsII/Edwards_EXT255H_Manual.pdf?srsltid=AfmBOoq5hEA6MF_3O2RKowE282Rhm_bVEkH4uVz3l7hzYSeTaKUUuNLJ)  
+[Turbo Pump](https://www.idealvac.com/files/manualsII/Edwards_EXT255H_Manual.pdf?srsltid=AfmBOoq5hEA6MF_3O2RKowE282Rhm_bVEkH4uVz3l7hzYSeTaKUUuNLJ) - EXT255H/ISO100    
 [Roughing Pump](https://us.my.edwardsvacuum.com/en/USD/Catalog/Pumps/Dry-Scroll-Pumps/nXDSi-Scroll-Pumps/nXDS15i/p/A73702983) - [PDF](https://github.com/johnbohunt/Purity.Monitor/blob/main/Hardware.Documentation/A73501880-Instructions.pdf)    
 [2W Flashlamp](https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/etd/Xe-F_TLS1022E.pdf) - L13651-12, pp. 7 for specs    
 [Cremat CR-110-R2.2](https://www.cremat.com/CR-110-R2.2.pdf)  
